@@ -1,0 +1,15 @@
+{
+  "name": "mini-battle-arena-deployment-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node restore-source.js && npm --prefix application install && npm --prefix application run build",
+    "start": "npm --prefix application start"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  }
+}
